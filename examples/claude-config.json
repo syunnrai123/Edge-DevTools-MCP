@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "edge-devtools": {
+      "command": "node",
+      "args": ["./dist/index.js"],
+      "env": {
+        "EDGE_DEBUG_PORT": "9222",
+        "EDGE_DEBUG_HOST": "localhost",
+        "EDGE_HEADLESS": "false"
+      }
+    }
+  }
+}
